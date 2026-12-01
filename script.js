@@ -40,16 +40,6 @@ const services = [
     description: 'Tratamento para hidratar, alinhar e reduzir o volume dos fios.'
   },
   {
-    id: 'penteados',
-    name: 'Penteados',
-    category: 'Beleza',
-    price: 'R$ 100',
-    duration: '1h',
-    icon: '🎀',
-    accent: '#fcd770',
-    description: 'Penteados para festas, eventos e momentos especiais.'
-  },
-  {
     id: 'trancas',
     name: 'Tranças',
     category: 'Beleza',
@@ -98,7 +88,7 @@ const professionals = [
     photo: 'assets/profissionais/Barbara Sophia.jpg',
     a: '#fcd770',
     b: '#fa9481',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Samira Eduarda',
@@ -106,7 +96,7 @@ const professionals = [
     photo: 'assets/profissionais/Samira Eduarda.jpg',
     a: '#69c7be',
     b: '#fcd770',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Gabrielly Rodrigues',
@@ -114,7 +104,7 @@ const professionals = [
     photo: 'assets/profissionais/Gabrielly Rodrigues.jpg',
     a: '#69c7be',
     b: '#c394cb',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Jhonattan Pietro',
@@ -122,7 +112,7 @@ const professionals = [
     photo: 'assets/profissionais/Jhonattan Pietro.jpg',
     a: '#fa9481',
     b: '#fcd770',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Iraneide Lourdes',
@@ -130,7 +120,7 @@ const professionals = [
     photo: 'assets/profissionais/Iraneide Lourdes.jpg',
     a: '#c394cb',
     b: '#69c7be',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Jorge Luis',
@@ -138,7 +128,7 @@ const professionals = [
     photo: 'assets/profissionais/Jorge Luis.jpg',
     a: '#fcd770',
     b: '#69c7be',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Giovanna Antunes',
@@ -146,7 +136,7 @@ const professionals = [
     photo: 'assets/profissionais/Giovanna Antunes.jpg',
     a: '#fa9481',
     b: '#c394cb',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Kauan Fernando',
@@ -154,7 +144,7 @@ const professionals = [
     photo: 'assets/profissionais/Kauan Fernando.jpg',
     a: '#69c7be',
     b: '#fa9481',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Heloisa Raphaela',
@@ -162,7 +152,7 @@ const professionals = [
     photo: 'assets/profissionais/Heloisa Raphaela.jpg',
     a: '#c394cb',
     b: '#fcd770',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Dhenneffer Rayanna',
@@ -170,7 +160,7 @@ const professionals = [
     photo: 'assets/profissionais/Dhenneffer Rayanna.jpg',
     a: '#fa9481',
     b: '#69c7be',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Isabelle Vitória',
@@ -178,7 +168,7 @@ const professionals = [
     photo: 'assets/profissionais/Isabelle Vitória.jpg',
     a: '#fcd770',
     b: '#c394cb',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Nicolly Moura',
@@ -186,7 +176,7 @@ const professionals = [
     photo: 'assets/profissionais/Nicolly Moura.jpg',
     a: '#69c7be',
     b: '#fcd770',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Assucena Macedo',
@@ -194,7 +184,7 @@ const professionals = [
     photo: 'assets/profissionais/Assucena Mascedo.jpg',
     a: '#c394cb',
     b: '#fa9481',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
   {
     name: 'Melissa Nakazato',
@@ -202,7 +192,7 @@ const professionals = [
     photo: 'assets/profissionais/Melissa Nakazato.jpg',
     a: '#fcd770',
     b: '#69c7be',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
+    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
   },
 ];
 
