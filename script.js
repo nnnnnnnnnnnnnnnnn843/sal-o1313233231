@@ -189,29 +189,21 @@ const professionals = [
     tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
   },
   {
-    name: 'Matheus Lima',
+    name: 'Assucena Macedo',
     role: 'Cabeleireiro',
-    photo: 'assets/profissionais/matheus-lima.jpg',
+    photo: 'assets/profissionais/Assucena Mascedo.jpg',
     a: '#c394cb',
     b: '#fa9481',
     tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
   },
   {
-    name: 'Sofia Martins',
+    name: 'Melissa Nakazato',
     role: 'Especialista em beleza infantil',
-    photo: 'assets/profissionais/sofia-martins.jpg',
+    photo: 'assets/profissionais/Melissa Nakazato.jpg',
     a: '#fcd770',
     b: '#69c7be',
     tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
   },
-  {
-    name: 'Bruno Almeida',
-    role: 'Cabeleireiro',
-    photo: 'assets/profissionais/bruno-almeida.jpg',
-    a: '#fa9481',
-    b: '#c394cb',
-    tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Penteados', 'Tranças', 'Lavagem', 'Escova']
-  }
 ];
 
 function renderServices() {
