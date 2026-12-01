@@ -181,7 +181,7 @@ const professionals = [
   {
     name: 'Assucena Macedo',
     role: 'Cabeleireiro',
-    photo: 'assets/profissionais/Assucena Mascedo.jpg',
+    photo: 'assets/profissionais/Assucena Macedo.jpg',
     a: '#c394cb',
     b: '#fa9481',
     tags: ['Corte Infantil', 'Corte Adulto', 'Progressiva', 'Botox', 'Tranças', 'Lavagem', 'Escova']
