@@ -2,6 +2,11 @@ name = "pentepula"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "pentepula-db"
+database_id = "4efc1b94-5e16-47b7-8496-117201602999"
+
 [assets]
 directory = "./"
 binding = "ASSETS"
