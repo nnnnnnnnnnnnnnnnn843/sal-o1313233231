@@ -316,7 +316,7 @@ function setupBooking() {
   const form = document.querySelector('#booking-form');
   if (!form) return;
 
-  form.addEventListener('submit', function(event) {
+  form.addEventListener('submit', async function(event) {
     event.preventDefault();
 
     const name = document.querySelector('#name')?.value.trim();
@@ -369,7 +369,35 @@ function setupBooking() {
       );
     }
 
-    form.reset();
+   try {
+  const response = await fetch('/api/agendamentos', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      name,
+      whatsapp,
+      email,
+      service: selectedService?.name || serviceId,
+      professional,
+      date,
+      time
+    })
+  });
+
+  const result = await response.json();
+
+  if (!response.ok || !result.success) {
+    throw new Error(result.error || 'Não foi possível salvar o agendamento.');
+  }
+
+  form.reset();
+
+} catch (error) {
+  alert('O agendamento não pôde ser salvo. Tente novamente.');
+  console.error(error);
+}
   });
 }
 
