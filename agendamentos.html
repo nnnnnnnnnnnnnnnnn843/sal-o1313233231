@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PentePula - Agendamentos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 30px;
+      background: #fffafc;
+      color: #333;
+    }
+    h1 { color: #c394cb; }
+    .actions { margin: 20px 0; display: flex; gap: 10px; flex-wrap: wrap; }
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 16px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    #reload { background: #69c7be; }
+    #clear { background: #fa9481; }
+    .status { margin: 15px 0; font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      min-width: 900px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #fcd770;
+    }
+    .empty {
+      padding: 30px;
+      background: white;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Agendamentos — PentePula</h1>
+
+  <div class="actions">
+    <button id="reload">Atualizar</button>
+    <button id="clear">Apagar todos</button>
+  </div>
+
+  <div id="status" class="status"></div>
+  <div id="content"></div>
+
+  <script>
+    const status = document.querySelector("#status");
+    const content = document.querySelector("#content");
+
+    function formatDate(date) {
+      if (!date) return "";
+      const parts = date.split("-");
+      return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : date;
+    }
+
+    async function loadAppointments() {
+      status.textContent = "Carregando...";
+      content.innerHTML = "";
+
+      try {
+        const response = await fetch("/api/agendamentos");
+        const data = await response.json();
+
+        if (!data.success) throw new Error(data.error || "Erro ao carregar.");
+
+        const list = data.agendamentos || [];
+
+        if (!list.length) {
+          content.innerHTML = '<div class="empty">Nenhum agendamento encontrado.</div>';
+          status.textContent = "0 agendamentos.";
+          return;
+        }
+
+        status.textContent = `${list.length} agendamento(s).`;
+
+        const table = document.createElement("table");
+        table.innerHTML = `
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>WhatsApp</th>
+              <th>E-mail</th>
+              <th>Serviço</th>
+              <th>Profissional</th>
+              <th>Data</th>
+              <th>Horário</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        `;
+
+        const tbody = table.querySelector("tbody");
+
+        list.forEach(item => {
+          const tr = document.createElement("tr");
+          [
+            item.name,
+            item.whatsapp,
+            item.email || "",
+            item.service,
+            item.professional,
+            formatDate(item.date),
+            item.time
+          ].forEach(value => {
+            const td = document.createElement("td");
+            td.textContent = value;
+            tr.appendChild(td);
+          });
+          tbody.appendChild(tr);
+        });
+
+        const wrap = document.createElement("div");
+        wrap.className = "table-wrap";
+        wrap.appendChild(table);
+        content.appendChild(wrap);
+      } catch (error) {
+        status.textContent = "Erro.";
+        content.innerHTML = `<div class="empty">${error.message}</div>`;
+      }
+    }
+
+    document.querySelector("#reload").addEventListener("click", loadAppointments);
+
+    document.querySelector("#clear").addEventListener("click", async () => {
+      if (!confirm("Tem certeza que deseja apagar TODOS os agendamentos?")) return;
+
+      try {
+        const response = await fetch("/api/agendamentos", { method: "DELETE" });
+        const data = await response.json();
+
+        if (!data.success) throw new Error(data.error || "Erro ao apagar.");
+
+        await loadAppointments();
+      } catch (error) {
+        alert(error.message);
+      }
+    });
+
+    loadAppointments();
+  </script>
+</body>
+</html>
